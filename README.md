@@ -1,4 +1,4 @@
-# StickerBot 🎞️🔊
+# StickerBot
 
 A WhatsApp bot that converts videos into animated stickers with sound.
 
@@ -53,19 +53,24 @@ pnpm install
 
 ### 3. Configure environment variables
 
-Create a `.env` file in the project root:
+Create an empty `.env` file in the project root:
 
-```env
-WA_SESSION_ID=stickersound-bot
-WA_SESSION_DATA_PATH=./.wa-session
-```
+### NOTE: Make sure to install these two packages via POWERSHELL
 
-These variables configure the WhatsApp session name and where session data is stored.
+1. Zstd :- Installation command: winget install --id Meta.Zstandard --exact
+
+2. FFmpeg :- Installation command: winget install Gyan.FFmpeg
+
+After Installation, close and reopen POWERSHELL and run these commands to check if it was installed correctly:
+FOr Zstd:  where.exe zstd.exe
+FOr FFmpeg: ffmpeg -versio
+
+ReOpen VSCode or any other IDE you are using. 
 
 ### 4. Start the bot
 
 ```bash
-pnpm bot
+npm bot
 ```
 
 Open-WA will launch a WhatsApp browser session. Scan the QR code with the WhatsApp account you want to connect.
@@ -77,7 +82,7 @@ Keep the session data directory safe so you can reuse your authenticated session
 Run the bot processor tests:
 
 ```bash
-pnpm test:bot
+npm test:bot
 ```
 
 ##Development
@@ -85,19 +90,19 @@ pnpm test:bot
 Start the Next.js development server:
 
 ```bash
-pnpm dev
+npm dev
 ```
 
 Build the application:
 
 ```bash
-pnpm build
+npm build
 ```
 
 Start the production web application:
 
 ```bash
-pnpm start
+npm start
 ```
 
 ## ⚙️ Configuration
@@ -110,7 +115,7 @@ FFmpeg must be installed and accessible from your system PATH.
 
 - Open-WA uses WhatsApp Web automation and is not an official WhatsApp API.
 - Unofficial automation may be affected by WhatsApp changes and may carry account restrictions.
-- Keep your WhatsApp session data private. Never commit `.env` or authentication files.
+- Never commit `.env` or authentication files.
 - Sound sticker playback may depend on WhatsApp client compatibility.
 
 ## 📌 Project Status
@@ -119,6 +124,6 @@ This project is under development. Features and compatibility may change as the 
 
 ## 👨‍💻 Author
 
-Built by [Daniel Godwin](https://github.com/ydkdan6).
+Built by [Daniel Eneojo Godwin](https://github.com/ydkdan6).
 
 [GitHub Repository](https://github.com/ydkdan6/StickerBot)
