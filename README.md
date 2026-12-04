@@ -4,7 +4,7 @@ A WhatsApp bot that converts videos into animated stickers with sound.
 
 StickerBot uses **Open-WA** to interact with WhatsApp and **FFmpeg** to process video and audio. The goal is to let you turn a video into a sound sticker directly from your WhatsApp chat.
 
-## ✨ How It Works
+##  How It Works
 
 1. Send a video to your WhatsApp Message Yourself chat.
 2. Reply to the video with `.audio`.
@@ -12,7 +12,7 @@ StickerBot uses **Open-WA** to interact with WhatsApp and **FFmpeg** to process 
 4. FFmpeg prepares the video and extracts its audio.
 5. The bot generates and sends the animated sound sticker back to the chat.
 
-## 🛠️ Built With
+##  Built With
 
 - [Node.js](https://nodejs.org/) – JavaScript runtime.
 - [TypeScript](https://www.typescriptlang.org/) – Application development.
@@ -20,7 +20,7 @@ StickerBot uses **Open-WA** to interact with WhatsApp and **FFmpeg** to process 
 - [FFmpeg](https://ffmpeg.org/) – Video and audio processing.
 - [Next.js](https://nextjs.org/) – Project web interface.
 
-## 🚀 Getting Started
+##  Getting Started
 
 ### Prerequisites
 
@@ -77,7 +77,7 @@ Open-WA will launch a WhatsApp browser session. Scan the QR code with the WhatsA
 
 Keep the session data directory safe so you can reuse your authenticated session.
 
-## 🧪 Testing
+##  Testing
 
 Run the bot processor tests:
 
@@ -105,24 +105,24 @@ Start the production web application:
 npm start
 ```
 
-## ⚙️ Configuration
+##  Configuration
 
 The bot uses the following configuration:
 
 FFmpeg must be installed and accessible from your system PATH.
 
-## ⚠️ Important Notes
+##  Important Notes
 
 - Open-WA uses WhatsApp Web automation and is not an official WhatsApp API.
 - Unofficial automation may be affected by WhatsApp changes and may carry account restrictions.
 - Never commit `.env` or authentication files.
 - Sound sticker playback may depend on WhatsApp client compatibility.
 
-## 📌 Project Status
+##  Project Status
 
 This project is under development. Features and compatibility may change as the implementation evolves.
 
-## 👨‍💻 Author
+##  Author
 
 Built by [Daniel Eneojo Godwin](https://github.com/ydkdan6).
 
